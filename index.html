@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ukasyah Maulidya — sekilas tentang aku</title>
+  <meta name="description" content="halaman kecil buat kenalan sama Ukasyah Maulidya, 16 tahun.">
+
+  <!-- font dari Google Fonts: Fredoka buat judul yang bulat & gemes, Quicksand buat teks, Caveat buat tulisan tangan -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- cursor custom, cuma muncul di device yang ada mouse -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-sparkle" id="cursorSparkle">✦</div>
+
+  <!-- preloader dulu sebelum masuk ke halamannya, quote-nya gonta-ganti (fitur 18) -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-blob"></div>
+    <p id="preloaderQuote">nunggu Ukasyah siap-siap dulu yaa<span class="dots"><span>.</span><span>.</span><span>.</span></span></p>
+  </div>
+
+  <!-- progress bar scroll dengan ikon mangkuk seblak (fitur 6) -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-fill" id="scrollProgressFill"></div>
+    <span class="scroll-progress-icon" id="scrollProgressIcon" style="left:0%">🥣</span>
+  </div>
+
+  <!-- background blob yang ngambang pelan-pelan -->
+  <div class="blob-bg" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+    <span class="blob blob-4"></span>
+    <span class="sparkle-field" id="sparkleField"></span>
+  </div>
+
+  <!-- tombol ganti tema: light -> dark -> cozy (fitur 2) -->
+  <button id="themeToggle" class="theme-toggle" aria-label="ganti tema">
+    <span class="theme-icon">🌙</span>
+  </button>
+
+  <!-- dock kontak melayang, ngikut pas discroll (fitur 1) -->
+  <nav class="floating-dock reveal" id="floatingDock" aria-label="kontak Ukasyah">
+    <a href="https://wa.me/6285795646552" target="_blank" rel="noopener" class="dock-btn dock-wa" data-label="WhatsApp">
+      <span class="dock-icon">💬</span>
+    </a>
+    <a href="https://instagram.com/i_yellalotbaca_" target="_blank" rel="noopener" class="dock-btn dock-ig" data-label="Instagram">
+      <span class="dock-icon">📸</span>
+    </a>
+    <a href="mailto:maulidyaukasyah@gmail.com" class="dock-btn dock-email" data-label="Email">
+      <span class="dock-icon">✉️</span>
+    </a>
+  </nav>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section id="hero" class="section hero">
+      <p class="eyebrow reveal">hai, kenalin...</p>
+      <h1 class="hero-name reveal">Ukasyah<br>Maulidya</h1>
+      <p class="hero-typing reveal">
+        <span id="typingText"></span><span class="cursor-blink">|</span>
+      </p>
+      <div class="hero-meta reveal">
+        <span class="pill">16 tahun</span>
+        <span class="pill">26 Februari 2010</span>
+        <span class="pill pill-clock" id="localClock">⏰ --:--</span>
+      </div>
+      <a href="#tentang" class="scroll-cue reveal" aria-label="scroll ke bawah">
+        <span>geser ke bawah yuk</span>
+        <span class="scroll-arrow">↓</span>
+      </a>
+    </section>
+
+    <!-- ============ TENTANG / FLIP CARD ============ -->
+    <section id="tentang" class="section about">
+      <h2 class="reveal">kalau ketemu aku...</h2>
+      <p class="section-sub reveal">klik kartunya, biar keliatan versi "real" aku 👀</p>
+
+      <div class="flip-card reveal pop-sound" id="flipCard" tabindex="0" role="button" aria-label="klik untuk membalik kartu">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <span class="flip-emoji">🙄</span>
+            <h3>di luar...</h3>
+            <p>diem, jutek, susah banget didekatin. gengsi soalnya~</p>
+            <span class="flip-hint">klik aku →</span>
+          </div>
+          <div class="flip-card-back">
+            <span class="flip-emoji">🤍</span>
+            <h3>aslinya...</h3>
+            <p>introvert, nga enakan kalau nolak orang, tapi kalau udah nyaman... baik banget kok, promise.</p>
+            <span class="flip-hint">← balikin lagi</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COZY CORNER (fitur 19) + animasi cozy (fitur 7) ============ -->
+    <section id="cozy" class="section cozy-corner">
+      <h2 class="reveal">sudut paling nyaman</h2>
+      <p class="section-sub reveal">tempat ternyaman versi aku: di kasur, dibungkus selimut, sambil nonton dracin.</p>
+
+      <div class="cozy-scene reveal" aria-hidden="true">
+        <div class="cozy-mug">
+          <span class="cozy-steam s1"></span>
+          <span class="cozy-steam s2"></span>
+          <span class="cozy-steam s3"></span>
+          <div class="cozy-mug-body"></div>
+          <div class="cozy-mug-handle"></div>
+        </div>
+        <div class="cozy-blanket"></div>
+        <div class="cozy-person">
+          <div class="cozy-head"></div>
+        </div>
+        <span class="cozy-heart h1">🧡</span>
+        <span class="cozy-heart h2">✨</span>
+      </div>
+      <p class="cozy-caption reveal">selimut + teh anget + drama China = healing instan ☕</p>
+    </section>
+
+    <!-- ============ GALERI FOTO — carousel (fitur 12) ============ -->
+    <section id="galeri" class="section gallery">
+      <h2 class="reveal">beberapa momen</h2>
+      <p class="section-sub reveal">geser fotonya pakai panah atau swipe ya ✨</p>
+
+      <div class="carousel reveal" id="photoCarousel">
+        <button class="carousel-btn prev" id="carouselPrev" aria-label="foto sebelumnya">‹</button>
+
+        <div class="carousel-track-wrap">
+          <ul class="carousel-track" id="carouselTrack">
+            <li class="photo-card">
+              <img src="foto1.jpg" alt="Foto 1 Ukasyah" loading="lazy"
+                   onload="this.parentElement.classList.add('loaded')"
+                   onerror="this.style.visibility='hidden'">
+              <div class="photo-placeholder">
+                <span class="cam-icon">📷</span>
+                <p>Foto 1</p>
+                <small>taruh <code>foto1.jpg</code> di sini</small>
+              </div>
+            </li>
+            <li class="photo-card">
+              <img src="foto2.jpg" alt="Foto 2 Ukasyah" loading="lazy"
+                   onload="this.parentElement.classList.add('loaded')"
+                   onerror="this.style.visibility='hidden'">
+              <div class="photo-placeholder">
+                <span class="cam-icon">📷</span>
+                <p>Foto 2</p>
+                <small>taruh <code>foto2.jpg</code> di sini</small>
+              </div>
+            </li>
+            <li class="photo-card">
+              <img src="foto3.jpg" alt="Foto 3 Ukasyah" loading="lazy"
+                   onload="this.parentElement.classList.add('loaded')"
+                   onerror="this.style.visibility='hidden'">
+              <div class="photo-placeholder">
+                <span class="cam-icon">📷</span>
+                <p>Foto 3</p>
+                <small>taruh <code>foto3.jpg</code> di sini</small>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <button class="carousel-btn next" id="carouselNext" aria-label="foto selanjutnya">›</button>
+      </div>
+      <div class="carousel-dots" id="carouselDots"></div>
+    </section>
+
+    <!-- ============ FAVORIT ============ -->
+    <section id="favorit" class="section favorites">
+      <h2 class="reveal">hal-hal favorit</h2>
+
+      <div class="fav-grid">
+        <div class="fav-card glass reveal">
+          <h3>warna</h3>
+          <div class="color-row">
+            <span class="swatch" style="background:#5DA0C2" title="biru"></span>
+            <span class="swatch" style="background:#1F1F1F" title="item"></span>
+            <span class="swatch" style="background:#84A877" title="ijo sage"></span>
+          </div>
+          <p>biru, item, ijo sage 💙🖤🌿</p>
+        </div>
+
+        <div class="fav-card glass reveal">
+          <h3>makanan</h3>
+          <div class="chip-row">
+            <span class="chip egg-trigger" data-egg="seblak">seblak 🌶️</span>
+            <span class="chip">bakso 🍲</span>
+            <span class="chip">mie ayam 🍜</span>
+          </div>
+          <p class="small-note">psst, coba klik "seblak" 👀</p>
+        </div>
+
+        <div class="fav-card glass reveal">
+          <h3>minuman</h3>
+          <div class="chip-row">
+            <span class="chip egg-trigger" data-egg="matcha">matcha 🍵</span>
+            <span class="chip">jus alpukat 🥑</span>
+            <span class="chip">jus mangga 🥭</span>
+          </div>
+          <p class="small-note">coba klik "matcha" juga deh 🍃</p>
+        </div>
+
+        <div class="fav-card glass reveal">
+          <h3>tontonan</h3>
+          <div class="chip-row">
+            <span class="chip">drama China 🎬</span>
+          </div>
+          <p class="small-note">dracin tuh emang nggak ada lawan, jujur.</p>
+        </div>
+      </div>
+
+      <!-- Quote generator (fitur 15) -->
+      <div class="quote-box glass reveal">
+        <p class="quote-text" id="quoteText">klik tombolnya buat liat quote receh favoritku ✨</p>
+        <button class="cute-btn-outline" id="quoteBtn">🎲 quote receh</button>
+      </div>
+    </section>
+
+    <!-- ============ SKILL / HOBBY BARS (fitur 17) ============ -->
+    <section id="skill" class="section skills">
+      <h2 class="reveal">"kemampuan" receh</h2>
+      <p class="section-sub reveal">bukan CV beneran, ini cuma jujur-jujuran aja 😆</p>
+
+      <div class="skill-list reveal">
+        <div class="skill-item">
+          <div class="skill-label"><span>jago rebahan</span><span>95%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-percent="95"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-label"><span>maraton dracin tanpa berhenti</span><span>92%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-percent="92"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-label"><span>bikin alasan buat ga keluar rumah</span><span>88%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-percent="88"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-label"><span>diem padahal banyak mikir</span><span>97%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-percent="97"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LAGU ============ -->
+    <section id="lagu" class="section song">
+      <h2 class="reveal">lagu yang diputer berkali-kali</h2>
+      <p class="section-sub reveal">taruh file <code>bertaut.mp3</code> di folder ini buat dengerin langsung dari sini</p>
+
+      <div class="song-card glass reveal">
+        <div class="album-art" id="albumArt">
+          <span class="music-note">♫</span>
+        </div>
+        <div class="song-info">
+          <h3>Bertaut</h3>
+          <p>Nadin Amizah</p>
+          <div class="waveform" id="waveform">
+            <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <p class="song-caption">lagu ini tuh... rasanya kayak dipeluk gitu.</p>
+        </div>
+        <button class="play-btn neumorphic" id="playBtn" aria-label="putar lagu">
+          <span id="playIcon">▶</span>
+        </button>
+        <audio id="audioPlayer" preload="none">
+          <source src="bertaut.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+
+      <!-- Spotify embed (fitur 11) -->
+      <div class="spotify-embed reveal">
+        <p class="section-sub" style="margin-bottom:14px;">atau dengerin versi Spotify-nya di sini 🎧</p>
+        <iframe style="border-radius:var(--radius-md)" src="https://open.spotify.com/embed/track/630DpnzdfjdVqv2yLfPbAX?theme=0"
+          width="100%" height="152" frameborder="0" allowfullscreen=""
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+      </div>
+    </section>
+
+    <!-- ============ TO-DO HARIAN (fitur 13) ============ -->
+    <section id="todo" class="section todo-section">
+      <h2 class="reveal">rencana hari ini</h2>
+      <p class="section-sub reveal">boleh kok dicoret-coret, anggep aja bantuin aku checklist 😆</p>
+
+      <ul class="todo-list glass reveal" id="todoList">
+        <li class="todo-item"><label><input type="checkbox"><span>bangun siang dengan damai</span></label></li>
+        <li class="todo-item"><label><input type="checkbox"><span>nonton 1 episode dracin (atau 10)</span></label></li>
+        <li class="todo-item"><label><input type="checkbox"><span>minum matcha</span></label></li>
+        <li class="todo-item"><label><input type="checkbox"><span>rebahan produktif</span></label></li>
+        <li class="todo-item"><label><input type="checkbox"><span>balas chat... mungkin</span></label></li>
+      </ul>
+    </section>
+
+    <!-- ============ MOOD TRACKER (fitur 5) ============ -->
+    <section id="mood" class="section mood-section">
+      <h2 class="reveal">mood aku hari ini</h2>
+      <p class="section-sub reveal" id="moodDate">memuat tanggal...</p>
+
+      <div class="mood-grid reveal" id="moodGrid">
+        <button class="mood-btn" data-mood="selimut" data-emoji="🛏️">🛏️<span>mager</span></button>
+        <button class="mood-btn" data-mood="ngopi" data-emoji="☕">☕<span>healing</span></button>
+        <button class="mood-btn" data-mood="dracin" data-emoji="🎬">🎬<span>baper dracin</span></button>
+        <button class="mood-btn" data-mood="capek" data-emoji="😮‍💨">😮‍💨<span>capek</span></button>
+        <button class="mood-btn" data-mood="senyum" data-emoji="🤍">🤍<span>baik-baik aja</span></button>
+      </div>
+      <p class="mood-result" id="moodResult">pilih salah satu mood aku dong~</p>
+    </section>
+
+    <!-- ============ KALKULATOR JODOH DRACIN (fitur 8) ============ -->
+    <section id="jodoh" class="section quiz-section">
+      <h2 class="reveal">kalkulator jodoh dracin 🎲</h2>
+      <p class="section-sub reveal">karakter drama China apa yang cocok sama kamu? jawab 3 pertanyaan ini~</p>
+
+      <div class="quiz-card glass reveal" id="quizCard">
+        <div class="quiz-question" data-q="1">
+          <p class="quiz-q-text">1. kalau lagi capek, kamu...</p>
+          <div class="quiz-options">
+            <button class="quiz-opt" data-score="dingin">diem aja sendirian</button>
+            <button class="quiz-opt" data-score="manis">cari orang buat dipeluk</button>
+            <button class="quiz-opt" data-score="misterius">ngilang tanpa kabar</button>
+            <button class="quiz-opt" data-score="cerewet">curhat panjang lebar</button>
+          </div>
+        </div>
+        <div class="quiz-question" data-q="2" hidden>
+          <p class="quiz-q-text">2. gaya deketin orang yang disuka?</p>
+          <div class="quiz-options">
+            <button class="quiz-opt" data-score="dingin">jaim, gengsi duluan</button>
+            <button class="quiz-opt" data-score="manis">perhatian receh tiap hari</button>
+            <button class="quiz-opt" data-score="misterius">kasih kode tipis-tipis</button>
+            <button class="quiz-opt" data-score="cerewet">ngobrol nonstop</button>
+          </div>
+        </div>
+        <div class="quiz-question" data-q="3" hidden>
+          <p class="quiz-q-text">3. weekend idealmu kayak gimana?</p>
+          <div class="quiz-options">
+            <button class="quiz-opt" data-score="dingin">di kamar, ga diganggu</button>
+            <button class="quiz-opt" data-score="manis">jalan kecil berdua</button>
+            <button class="quiz-opt" data-score="misterius">solo trip dadakan</button>
+            <button class="quiz-opt" data-score="cerewet">kumpul rame-rame</button>
+          </div>
+        </div>
+
+        <div class="quiz-result" id="quizResult" hidden>
+          <span class="quiz-result-emoji" id="quizResultEmoji">🎬</span>
+          <h3 id="quizResultTitle">...</h3>
+          <p id="quizResultDesc">...</p>
+          <button class="cute-btn-outline" id="quizRetake">ulang kuisnya</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ACCORDION (fitur 16) ============ -->
+    <section id="faq" class="section faq-section">
+      <h2 class="reveal">yang sering ditanyain</h2>
+
+      <div class="faq-list reveal" id="faqList">
+        <div class="faq-item">
+          <button class="faq-question">kenapa diem mulu sih? <span class="faq-arrow">⌄</span></button>
+          <div class="faq-answer"><p>bukan marah kok, emang gitu orangnya. butuh waktu buat nyaman aja.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">susah banget didekatin? <span class="faq-arrow">⌄</span></button>
+          <div class="faq-answer"><p>gengsi aja sebenernya hehe, tapi kalau udah kenal, santai kok.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">kenapa suka banget dracin? <span class="faq-arrow">⌄</span></button>
+          <div class="faq-answer"><p>ceritanya dalem, slow-burn-nya nampol, plus settingnya indah-indah.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">boleh ga sih chat duluan?<span class="faq-arrow">⌄</span></button>
+          <div class="faq-answer"><p>boleh banget! kontaknya ada di tombol melayang itu tuh ✨</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GUESTBOOK + PESAN RAHASIA (fitur 3 & 4) ============ -->
+    <section id="guestbook" class="section guestbook-section">
+      <h2 class="reveal">tinggalin jejak di sini</h2>
+      <p class="section-sub reveal">tulis pesan kecil, nanti muncul jadi sticky note di bawah ini 💌</p>
+
+      <div class="sticky-board reveal" id="stickyBoard">
+        <div class="sticky-note pinned">
+          <span class="pin">📌</span>
+          <p class="sticky-from">dari Fadhil</p>
+          <p class="sticky-msg">"matahari boleh bersinar terik. tapi tetap kamu yang paling menarik, anjaaas"</p>
+        </div>
+      </div>
+
+      <form class="guestbook-form glass reveal" id="guestbookForm">
+        <input type="text" id="gbName" placeholder="nama kamu" maxlength="24" required>
+        <textarea id="gbMsg" placeholder="pesan singkat..." maxlength="120" required></textarea>
+        <button type="submit" class="cute-btn-outline">tempel sticky note 📌</button>
+        <p class="small-note">catatan: pesan ini cuma tampil sementara di browser kamu, belum tersimpan ke server ya.</p>
+      </form>
+
+      <!-- Pesan rahasia / anonim, lewat WA atau Email (fitur 3) -->
+      <div class="anon-box glass reveal">
+        <h3>mau bilang sesuatu tanpa ribet?</h3>
+        <p class="section-sub" style="margin-bottom:16px;">tulis di sini, nanti kebuka otomatis lewat WhatsApp atau Email aku. jujur ini bukan beneran anonim ya, soalnya tetep masuk ke WA/email-ku — tapi nggak akan aku post ulang kok 🤍</p>
+        <textarea id="anonMsg" placeholder="mau cerita apa..." rows="3"></textarea>
+        <div class="anon-actions">
+          <button class="cute-btn-outline" id="anonWaBtn">💬 kirim ke WhatsApp</button>
+          <button class="cute-btn-outline" id="anonEmailBtn">✉️ kirim ke Email</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TEMPAT IMPIAN ============ -->
+    <section id="impian" class="section dream">
+      <h2 class="reveal">tempat impian</h2>
+
+      <div class="dream-card reveal" id="dreamCard">
+        <div class="dream-card-shine"></div>
+        <span class="dream-flag">🇨🇳</span>
+        <h3>China</h3>
+        <p>pengen banget kesana suatu saat nanti.</p>
+        <button class="dream-btn" id="dreamBtn">lihat alasannya</button>
+      </div>
+    </section>
+
+    <!-- ============ RUANG HENING ============ -->
+    <section id="hening" class="section quiet-night">
+      <div class="stars" id="starsField"></div>
+      <p class="quiet-label">hal kecil yang bikin bahagia</p>
+      <p class="quiet-quote">
+        "bisa dipertemukan kembali sama bapa,<br>
+        walaupun lewat mimpi juga nggak apa-apa."
+      </p>
+      <p class="quiet-sub">semoga mimpi itu sering-sering datang.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p id="footerText">dibuat dengan banyak debug & banyak sayang, untuk Ukasyah 🩵 <span class="footer-hint">(klik aku)</span></p>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="balik ke atas">↑</button>
+
+  <!-- modal buat "tempat impian" -->
+  <div class="modal-overlay" id="dreamModal">
+    <div class="modal-box glass">
+      <button class="modal-close" id="modalClose" aria-label="tutup">✕</button>
+      <span class="dream-flag" style="font-size:2.5rem;">🇨🇳</span>
+      <h3>kenapa China?</h3>
+      <p>soalnya drama-drama China kesukaan aku settingnya kebanyakan di sana, jadi pengen banget liat langsung tempat-tempat itu beneran ada.</p>
+      <p class="small-note">someday, semoga kesampean 🤍</p>
+    </div>
+  </div>
+
+  <!-- toast container buat notif kecil -->
+  <div class="emoji-rain" id="emojiRain" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

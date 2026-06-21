@@ -1,0 +1,30 @@
+cara pakai folder ini:
+
+1. semua file udah lengkap dalam satu folder: index.html, style.css,
+   script.js, foto1.jpg, foto2.jpg, foto3.jpg, dan bertaut.mp3.
+   jangan dipisah-pisah, taruh semuanya tetap dalam folder yang sama.
+
+2. buka index.html di browser buat liat hasilnya. foto & lagu otomatis
+   muncul, ga perlu edit kode apa-apa lagi.
+
+3. kalau mau ganti foto atau lagu, tinggal timpa file foto1.jpg / foto2.jpg /
+   foto3.jpg / bertaut.mp3 dengan file baru tapi nama filenya disamain ya.
+
+4. kalau mau upload ke internet (jadi link yang bisa dibuka orang lain),
+   upload SEMUA file di folder ini ke layanan hosting gratis kayak
+   Netlify / GitHub Pages / Vercel.
+
+   penting: tombol WhatsApp, Instagram, dan Email di pojok layar bakal
+   nampilin nomor & kontak kamu ke SIAPAPUN yang buka websitenya. sebelum
+   upload ke internet, coba pikirin lagi apa kamu nyaman kontak itu keliatan
+   publik — kalau enggak, tinggal hapus/ganti link-nya di bagian
+   "floating-dock" pada index.html.
+
+5. tema bisa diganti lewat tombol bulat di pojok kanan atas: terang -> gelap
+   -> cozy (selimut merah), gantian terus tiap diklik.
+
+6. fitur "pesan rahasia" & "guestbook" itu jalan di browser doang, belum
+   nyambung ke server manapun — jadi catatan/sticky note yang ditulis
+   pengunjung bakal ilang kalau halamannya direfresh. itu normal, bukan bug.
+
+selamat pakai, Ukasyah! 🧡
